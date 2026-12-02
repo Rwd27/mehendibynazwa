@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehandi by Nazwa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@1,700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, warm and elegant: a bride choosing her artist
+   IDEA a henna cone's work on skin: the logo's mandala, cream line on deep henna brown
+   PICTURE the mandala logo large in the hero; drawn henna motifs for each style
+   COLOUR henna brown #3d1919 ground, cream #f0ebdc ink, fresh-stain orange #c8692e accent
+   TYPE Lobster Two italic (logo script) + Montserrat (logo caps)
+   LAYOUT hero logo-left on brown, booking as one calm panel; phone stacks title, logo, button */
+:root{color-scheme:light dark;--bg:light-dark(#f7f2e6,#2a1010);--ink:light-dark(#2e1414,#f0ebdc);--soft:light-dark(#6b4a40,#cdbfae);--card:light-dark(#fffaf0,#371717);--line:light-dark(#e2d5bf,#55302a);--brown:#3d1919;--cream:#f0ebdc;--acc:light-dark(#b4561f,#e08a4f);--skin:light-dark(#f3dcc4,#4a2620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font:700 italic clamp(32px,4.4vw,46px)/1.08 "Lobster Two",Georgia,serif}
+h3{font-size:18px;font-weight:600}
+p{margin:.4em 0}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;font:600 15px Montserrat,sans-serif;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:var(--brown);color:var(--cream);display:flex;align-items:center;gap:16px;padding:8px max(5vw,16px);flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 italic 22px "Lobster Two",serif}
+nav .brand img{width:44px;height:44px}
+nav .links{display:flex;gap:4px 18px;margin-left:auto;flex-wrap:wrap;font-size:14px}
+nav .links a{text-decoration:none;padding:8px 0;opacity:.85}
+nav .links a:hover{opacity:1}
+nav .bk{min-height:40px;padding:0 18px;background:var(--cream);color:var(--brown);border-color:var(--cream)}
+.hero{background:var(--brown);color:var(--cream);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font:700 italic clamp(44px,6.4vw,78px)/1.02 "Lobster Two",Georgia,serif}
+.hero p{color:#d9cbb8;font-size:17px;max-width:46ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero .cta .btn.fill{background:#d9773a;border-color:#d9773a}
+.hero .logo{width:100%;max-width:500px;justify-self:center}
+.hero .logo img{width:100%;height:auto;animation:rise 1.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){.hero .logo img{animation:none}html{scroll-behavior:auto}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:1px;background:#ffffff1f;margin-top:40px;border-radius:14px;overflow:hidden}
+.facts div{background:var(--brown);padding:16px 18px}
+.facts b{display:block;font:700 italic 28px "Lobster Two",serif;color:#f3b483;white-space:nowrap}
+.facts span{font-size:14px;color:#d9cbb8}
+.row{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.gal figure{flex:0 0 clamp(230px,28vw,300px);scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--skin)}
+.gal figcaption{padding:14px 16px 18px}
+.gal figcaption p{color:var(--soft);font-size:14px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.note{font-size:13px;color:var(--soft);margin-top:8px}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.pc .amt{font:700 italic 34px "Lobster Two",serif;color:var(--acc);white-space:nowrap;margin:6px 0}
+.pc ul{margin:10px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.booking{background:var(--brown);color:var(--cream)}
+.bk-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+.panel{background:#2c1010;border:1px solid #ffffff1c;border-radius:20px;padding:clamp(18px,3vw,28px)}
+.step{margin-bottom:22px}
+.step>label,.step>.lab{display:block;font-weight:600;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid #ffffff2e;background:transparent;color:var(--cream);font:500 15px Montserrat,sans-serif;cursor:pointer;text-align:left}
+.chip small{display:block;color:#c7b6a2;font-size:13px}
+.chip[aria-pressed=true]{background:var(--cream);color:var(--brown);border-color:var(--cream)}
+.chip[aria-pressed=true] small{color:#6b4a40}
+.chip:disabled{opacity:.35;cursor:not-allowed}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
+.cal .dh{font-size:13px;color:#c7b6a2;padding:4px 0}
+.cal button{min-height:44px;border-radius:10px;border:1px solid #ffffff1f;background:#ffffff08;color:var(--cream);font:500 15px Montserrat,sans-serif;cursor:pointer}
+.cal button[aria-pressed=true]{background:#d9773a;border-color:#d9773a;color:#fff}
+.cal button:disabled{opacity:.25;cursor:not-allowed}
+.calhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.calhead button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff2e;background:transparent;color:var(--cream);font-size:18px;cursor:pointer}
+.calhead button:disabled{opacity:.3}
+.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid #ffffff33;background:#ffffff0d;color:var(--cream);font:16px Montserrat,sans-serif}
+textarea{min-height:84px;resize:vertical}
+select option{color:#2e1414}
+.field label{display:block;font-size:14px;margin-bottom:6px;color:#d9cbb8}
+.stepper{display:flex;align-items:center;gap:10px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:1.5px solid #ffffff33;background:transparent;color:var(--cream);font-size:20px;cursor:pointer}
+.stepper output{min-width:3ch;text-align:center;font-weight:600;font-size:18px}
+.sum{position:sticky;top:84px}
+.sum dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:14px 0}
+.sum dt{color:#c7b6a2;font-size:14px}
+.sum dd{margin:0;text-align:right;font-weight:500}
+.est{font:700 italic clamp(30px,4vw,40px) "Lobster Two",serif;color:#f3b483;white-space:nowrap}
+.err{color:#ffb4a0;font-size:14px;min-height:1.2em;margin:8px 0}
+.done{display:none}
+.done.on{display:block}
+.done pre{white-space:pre-wrap;background:#ffffff0d;border-radius:12px;padding:14px;font:14px/1.5 Montserrat,sans-serif;margin:12px 0}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.rev{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:center}
+.score{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;text-align:center}
+.score b{font:700 italic clamp(56px,8vw,88px)/1 "Lobster Two",serif;color:var(--acc);white-space:nowrap}
+.bar{display:grid;grid-template-columns:3.2em minmax(0,1fr) 2.4em;gap:10px;align-items:center;font-size:14px;margin-top:8px;text-align:left}
+.bar i{display:block;height:8px;border-radius:4px;background:var(--line)}
+.bar i span{display:block;height:100%;border-radius:4px;background:var(--acc)}
+.themes{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.themes li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:16px;counter-reset:s}
+.steps div{border-top:2px solid var(--acc);padding-top:14px}
+.steps h3::before{counter-increment:s;content:counter(s) ". ";color:var(--acc)}
+.steps p{color:var(--soft);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+details p{color:var(--soft)}
+footer{background:var(--brown);color:var(--cream)}
+.foot{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.foot img{width:150px}
+.foot p,.foot a{color:#d9cbb8}
+.small{font-size:13px;color:#b8a592;margin-top:28px}
+@media(max-width:860px){.bk-grid,.rev{grid-template-columns:minmax(0,1fr)}.sum{position:static}.foot{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav{flex-wrap:nowrap;gap:10px}nav .brand{font-size:18px;white-space:nowrap}nav .brand img{width:36px;height:36px}nav .bk{margin-left:auto;padding:0 14px;font-size:14px;white-space:nowrap}.hero{grid-template-columns:minmax(0,1fr)}.hero .logo{max-width:300px;order:-1}nav .links{display:none}.f2{grid-template-columns:minmax(0,1fr)}.cal{gap:4px}.cal button{min-height:40px;font-size:14px}}
+
+/* motion */
+nav{transition:box-shadow .4s,padding .4s}
+nav.sc{box-shadow:0 8px 28px #0006;padding-block:4px}
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero .spin{position:absolute;z-index:-1;width:min(1150px,140vw);right:-22%;top:50%;margin-top:calc(min(1150px,140vw)/-2);opacity:.07;animation:rot 150s linear infinite;pointer-events:none}
+@keyframes rot{to{transform:rotate(360deg)}}
+.hero h1,.hero p,.hero .cta,.hero .facts{animation:up 1s cubic-bezier(.2,.7,.2,1) both}
+.hero p{animation-delay:.15s}.hero .cta{animation-delay:.3s}.hero .facts{animation-delay:.45s}
+.hero .logo{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.hero .logo img{animation:logoIn 1.4s cubic-bezier(.2,.7,.2,1) both .1s}
+@keyframes logoIn{from{opacity:0;transform:scale(.9) rotate(-8deg)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.facts div{transition:background .3s}
+.facts div:hover{background:#4a2020}
+.btn{transition:transform .25s,box-shadow .25s,filter .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #3d191940}
+.btn.fill{position:relative;overflow:hidden}
+.btn.fill::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff60 50%,transparent 65%);transform:translateX(-130%);animation:shine 5s ease-in-out infinite 1.5s;pointer-events:none}
+@keyframes shine{0%,70%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.gal figure{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.gal figure:hover{transform:translateY(-8px);box-shadow:0 20px 40px #3d191930}
+.gal figure>div{overflow:hidden}
+.gal img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.gal figure:hover img{transform:scale(1.07)}
+.pc{transition:transform .4s,box-shadow .4s,border-color .4s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 18px 36px #3d191922;border-color:var(--acc)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.on{opacity:1;transform:none}
+.vine{display:block;width:min(900px,90%);height:auto;margin:0 auto;color:var(--acc)}
+.vine path.l{stroke-dasharray:1700;stroke-dashoffset:1700;transition:stroke-dashoffset 2.6s ease-in-out}
+.vine .lf{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:opacity .6s,transform .6s cubic-bezier(.3,1.6,.5,1)}
+.vine.on path.l{stroke-dashoffset:0}
+.vine.on .lf{opacity:1;transform:none}
+.chip,.cal button{transition:background .25s,color .25s,border-color .25s,transform .2s}
+.chip:hover,.cal button:not(:disabled):hover{transform:translateY(-2px);border-color:#ffffff80}
+.chip[aria-pressed=true],.cal button[aria-pressed=true]{animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{50%{transform:scale(1.08)}}
+.est.flash{animation:flash .6s ease}
+@keyframes flash{0%{transform:scale(.92);opacity:.4}100%{transform:none;opacity:1}}
+.done.on{animation:up .7s cubic-bezier(.2,.7,.2,1)}
+details{transition:background .3s}
+details[open] p{animation:up .5s ease}
+.themes li{transition:transform .3s}
+.themes li:hover{transform:translateX(6px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.vine path.l{stroke-dashoffset:0}.vine .lf{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="brand" href="#top"><img src="mark.png" alt="">Mehandi by Nazwa</a>
+  <div class="links"><a href="#styles">Gallery</a><a href="#prices">Prices</a><a href="#insta">Instagram</a><a href="#how">How it works</a><a href="#contact">Contact</a></div>
+  <a class="btn bk" href="#book">Book a slot</a>
+</nav>
+
+<header class="band hero" id="top">
+  <img class="spin" src="mark-bg.png" alt="" aria-hidden="true">
+  <div>
+    <h1>Bridal mehandi, drawn by hand in Bangalore</h1>
+    <p>Fine, detailed bridal and festive designs by Nazwa and her team, using 100% herbal henna prepared in-house for a deep, safe stain. Based in North Bangalore, serving brides and families across the city since 2013.</p>
+    <div class="cta"><a class="btn fill" href="#book">Book your slot</a><a class="btn" href="#styles">See her work</a></div>
+    <div class="facts">
+      <div><b>9,800+</b><span>followers on Instagram</span></div>
+      <div><b>Since 2013</b><span>district-level first prize winner</span></div>
+      <div><b>20+ guests</b><span>at a time with the full team</span></div>
+    </div>
+  </div>
+  <div class="logo"><img src="logo-web.png" alt="Mehandi by Nazwa logo: a mandala with an N monogram"></div>
+</header>
+
+<section class="band" id="styles">
+  <div class="in">
+    <div class="row">
+      <div><h2>Her recent work</h2><p class="lead">Real brides from Nazwa's Instagram. Every design can be made personal: initials, a couple's story, or motifs that match your outfit.</p></div>
+      <div class="arrows"><button type="button" id="gp" aria-label="Previous style">‹</button><button type="button" id="gn" aria-label="Next style">›</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Mehandi gallery"></div>
+  </div>
+</section>
+
+<section class="band" id="prices" style="padding-top:0">
+  <div class="in">
+    <h2>Prices</h2>
+    <p class="lead">Starting prices from her listing. Final quotes depend on coverage and detail, and Nazwa confirms them before you pay the advance.</p>
+    <div class="prices" style="margin-top:24px">
+      <div class="pc"><h3>Bridal mehandi</h3><div class="amt">from ₹2,500</div><p>Hands and feet packages from ₹2,500 to ₹4,999.</p><ul><li>Custom bridal story designs</li><li>Herbal in-house henna</li><li>Zardozi, Rajasthani, Arabic and more</li></ul></div>
+      <div class="pc"><h3>Family &amp; guests</h3><div class="amt">₹200–250</div><p>Per hand, for the bride's family and wedding guests.</p><ul><li>Team works on many guests at once</li><li>Quick Arabic and floral designs</li><li>Ideal for mehandi night</li></ul></div>
+      <div class="pc"><h3>Festivals &amp; functions</h3><div class="amt">On request</div><p>Roka, engagement, Eid, Karva Chauth, Teej, Raksha Bandhan and Diwali.</p><ul><li>Single person or group</li><li>Quote sent with your booking</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band booking" id="book">
+  <div class="in">
+    <h2>Book a slot</h2>
+    <p style="color:#d9cbb8;max-width:62ch">Pick your occasion, date and time. Your request goes straight to Nazwa, and the slot is yours once she confirms and the advance is paid.</p>
+    <div class="bk-grid" style="margin-top:28px">
+      <form class="panel" id="form" novalidate>
+        <div class="step"><span class="lab">1. Occasion</span><div class="chips" id="svc"></div></div>
+        <div class="step" id="guestStep"><span class="lab">2. People and hands</span>
+          <div class="f2">
+            <div class="field"><label for="ppl">People getting mehandi</label><div class="stepper"><button type="button" data-d="-1" aria-label="Fewer people">−</button><output id="ppl">6</output><button type="button" data-d="1" aria-label="More people">+</button></div></div>
+            <div class="field"><label for="hands">Hands each</label><select id="hands"><option value="1">One hand</option><option value="2" selected>Both hands</option></select></div>
+          </div>
+        </div>
+        <div class="step"><span class="lab" id="dl">3. Date</span>
+          <div class="calhead"><button type="button" id="cp" aria-label="Previous month">‹</button><b id="cm"></b><button type="button" id="cn" aria-label="Next month">›</button></div>
+          <div class="cal" id="cal" aria-labelledby="dl"></div>
+        </div>
+        <div class="step"><span class="lab">4. Time</span><div class="chips" id="slots"></div></div>
+        <div class="step"><span class="lab">5. Your details</span>
+          <div class="f2">
+            <div class="field"><label for="nm">Name</label><input id="nm" autocomplete="name" required></div>
+            <div class="field"><label for="ph">Phone / WhatsApp</label><input id="ph" type="tel" autocomplete="tel" inputmode="tel" required></div>
+            <div class="field"><label for="ar">Area or venue in Bangalore</label><input id="ar" placeholder="e.g. Hebbal, Whitefield"></div>
+            <div class="field"><label for="ev">Event date, if different</label><input id="ev" placeholder="e.g. wedding on 14 Feb"></div>
+          </div>
+          <div class="field" style="margin-top:12px"><label for="nt">Design ideas or notes</label><textarea id="nt" placeholder="Initials, outfit colour, a photo you liked on Instagram"></textarea></div>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn fill" type="submit" style="width:100%;background:#d9773a;border-color:#d9773a">Send booking request</button>
+      </form>
+
+      <aside class="panel sum" aria-live="polite">
+        <div id="sumBox">
+          <h3>Your booking</h3>
+          <dl id="dl2"></dl>
+          <div style="color:#c7b6a2;font-size:14px">Estimate</div>
+          <div class="est" id="est"></div>
+          <p style="color:#c7b6a2;font-size:14px">An advance holds the date and is non-refundable. Pay the rest on the day by cash, card, net banking or cheque.</p>
+        </div>
+        <div class="done" id="done">
+          <h3>Almost done</h3>
+          <p>Send this request to Nazwa so she can confirm your slot. Reference <b id="ref"></b>.</p>
+          <pre id="msg"></pre>
+          <div class="acts">
+            <a class="btn fill" id="ig" href="https://ig.me/m/mehndi_by_nazwa" style="background:#d9773a;border-color:#d9773a">Send on Instagram</a>
+            <a class="btn fill" id="wa" hidden style="background:#25a35a;border-color:#25a35a">Send on WhatsApp</a>
+            <button class="btn" type="button" id="cp2">Copy details</button>
+          </div>
+          <p class="err" id="cpm" style="color:#c7b6a2"></p>
+          <button class="btn" type="button" id="again" style="margin-top:8px">Edit booking</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="insta">
+  <div class="in rev">
+    <div class="score">
+      <b>9,855</b>
+      <p>followers and more than 1,100 posts on Instagram</p>
+      <p style="margin-top:16px"><a class="btn fill" href="https://www.instagram.com/mehndi_by_nazwa/">Follow @mehndi_by_nazwa</a></p>
+    </div>
+    <div>
+      <h2>See every bride on Instagram</h2>
+      <p class="lead" style="margin-top:12px">Nazwa posts her latest bridal, guest and festival work almost every week. Her story highlights show guest henna, stain results, client reviews and pro photos from weddings around Bangalore.</p>
+      <ul class="themes" style="margin-top:20px">
+        <li><b>Guest henna</b> for the whole family on mehandi night.</li>
+        <li><b>Stain results</b> the morning after, from her herbal henna.</li>
+        <li><b>Client reviews</b> shared by her brides.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how" style="padding-top:0">
+  <div class="in">
+    <h2>How booking works</h2>
+    <div class="steps" style="margin-top:24px">
+      <div><h3>Request</h3><p>Choose your occasion, date and time above and send the request.</p></div>
+      <div><h3>Confirm</h3><p>Nazwa replies with availability and a final quote for your design.</p></div>
+      <div><h3>Hold the date</h3><p>Pay the advance to lock the slot. A phone call alone doesn't hold a date.</p></div>
+      <div><h3>Mehandi day</h3><p>Come with clean, dry hands and no lotion, and let the paste rest for a deeper colour.</p></div>
+    </div>
+    <div style="margin-top:32px;max-width:760px">
+      <details><summary>Is the henna safe for sensitive skin?</summary><p>Nazwa prepares 100% herbal henna in-house, made to suit all skin types.</p></details>
+      <details><summary>How early should a bride book?</summary><p>Wedding season fills quickly. Book as soon as your date is fixed, especially for Saturdays and Sundays.</p></details>
+      <details><summary>Can the team handle a large mehandi night?</summary><p>Yes. The team can work on about 20 to 29 guests at a time.</p></details>
+      <details><summary>Is the advance refundable?</summary><p>No. The advance holds your date for you, so it isn't refunded on cancellation.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="band" id="contact">
+  <div class="in foot">
+    <img src="logo-web.png" alt="Mehandi by Nazwa">
+    <div><h2 style="color:var(--cream)">Visit or message</h2><p>Headquartered in North Bangalore<br>Horamavu, Kalyan Nagar, Bangalore 560043</p><p>Bridal, family and festival mehandi across Bangalore.</p></div>
+    <div><h3>Find Nazwa</h3><p><a href="https://www.instagram.com/mehndi_by_nazwa">Instagram: @mehndi_by_nazwa</a></p><p><a href="https://wa.me/917795558758">WhatsApp: +91 77955 58758</a></p><a class="btn" href="#book" style="margin-top:10px;color:var(--cream)">Book a slot</a></div>
+  </div>
+  <p class="in small">© <span id="yr"></span> Mehandi by Nazwa · Bangalore</p>
+</footer>
+
+<script>
+{
+const WA = "917795558758";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr = n => '₹' + n.toLocaleString('en-IN');
+
+/* gallery */
+const photos = [
+  ['bridal-palace','Bridal: palace and lotus','Full-arm bridal work with domes, peacocks and lotus bands.'],
+  ['bridal-peacock','Bridal: peacock story','Peacock palms with a personal detail woven into the cuffs.'],
+  ['arabic-floral','Arabic floral','Bold roses and vines with open skin for a lighter look.'],
+  ['bridal-elephant','Bridal: elephant mandala','Elephant procession across the palms, peacocks at the wrist.'],
+  ['crossed-hands','Bridal: back of hand','Lace-style jaali and lotus cuffs on the backs of the hands.'],
+  ['hands-and-feet','Hands and feet','The full bridal set, with matching peacock designs on the feet.'],
+  ['haldi-bride','Haldi day','A bride on her haldi, showing off fine finger work.'],
+  ['bride-portrait','Mehandi night','Dense floral bridal mehandi and a deep, even stain.']
+];
+$('gal').innerHTML = photos.map(([f, n, d]) => `<figure><div><img src="${f}.jpg" alt="${esc(n)} mehandi by Nazwa" loading="lazy"></div><figcaption><h3>${esc(n)}</h3><p>${esc(d)}</p></figcaption></figure>`).join('');
+const gscroll = d => { const f = $('gal').firstElementChild; $('gal').scrollBy({ left: d * (f.offsetWidth + 16), behavior: 'smooth' }); };
+$('gp').onclick = () => gscroll(-1); $('gn').onclick = () => gscroll(1);
+$('gal').addEventListener('keydown', e => { if (e.key === 'ArrowRight') gscroll(1); if (e.key === 'ArrowLeft') gscroll(-1); });
+
+/* booking */
+const services = [
+  { id: 'bridal', name: 'Bridal', note: 'from ₹2,500', lo: 2500, hi: 4999, guests: false },
+  { id: 'guests', name: 'Family & guests', note: '₹200–250 per hand', per: [200, 250], guests: true },
+  { id: 'bridal+', name: 'Bride + family', note: 'package', lo: 2500, hi: 4999, per: [200, 250], guests: true },
+  { id: 'fest', name: 'Festival / function', note: 'quote on request', guests: true, quote: true }
+];
+const slots = [['Morning', '9 am – 12 pm'], ['Afternoon', '12 – 4 pm'], ['Evening', '4 – 8 pm'], ['Night', '8 – 11 pm, mehandi nights']];
+const today = new Date(); today.setHours(0, 0, 0, 0);
+const max = new Date(today); max.setMonth(max.getMonth() + 12);
+const st = { svc: 'bridal', ppl: 6, hands: 2, date: null, slot: null, view: new Date(today.getFullYear(), today.getMonth(), 1) };
+const svc = () => services.find(x => x.id === st.svc);
+
+const drawSvc = () => {
+  $('svc').innerHTML = services.map(x => `<button type="button" class="chip" data-s="${x.id}" aria-pressed="${x.id === st.svc}">${esc(x.name)}<small>${esc(x.note)}</small></button>`).join('');
+  $('guestStep').hidden = !svc().guests;
+};
+const drawSlots = () => {
+  $('slots').innerHTML = slots.map(([n, t]) => `<button type="button" class="chip" data-t="${n}" aria-pressed="${st.slot === n}">${n}<small>${t}</small></button>`).join('');
+};
+const fmt = d => d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+const drawCal = () => {
+  const v = st.view, y = v.getFullYear(), m = v.getMonth();
+  $('cm').textContent = v.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
+  $('cp').disabled = y === today.getFullYear() && m === today.getMonth();
+  $('cn').disabled = v >= new Date(max.getFullYear(), max.getMonth(), 1);
+  const first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate();
+  let h = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].map(d => `<span class="dh">${d}</span>`).join('');
+  h += '<span></span>'.repeat(first);
+  for (let d = 1; d <= days; d++) {
+    const dt = new Date(y, m, d), off = dt < today || dt > max;
+    const sel = st.date && dt.getTime() === st.date.getTime();
+    h += `<button type="button" data-d="${dt.getTime()}" ${off ? 'disabled' : ''} aria-pressed="${!!sel}" aria-label="${fmt(dt)}">${d}</button>`;
+  }
+  $('cal').innerHTML = h;
+};
+const estimate = () => {
+  const s = svc(); if (s.quote) return 'Quote on request';
+  let lo = s.lo || 0, hi = s.hi || 0;
+  if (s.per) { const h = st.ppl * st.hands; lo += h * s.per[0]; hi += h * s.per[1]; }
+  return lo === hi ? inr(lo) : inr(lo) + ' – ' + inr(hi);
+};
+const summary = () => {
+  const s = svc(), rows = [['Occasion', s.name]];
+  if (s.guests) rows.push(['Guests', `${st.ppl} × ${st.hands === 2 ? 'both hands' : 'one hand'}`]);
+  rows.push(['Date', st.date ? fmt(st.date) : 'Pick a date'], ['Time', st.slot ? st.slot + ', ' + slots.find(x => x[0] === st.slot)[1] : 'Pick a time']);
+  $('dl2').innerHTML = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+  const ee = $('est'); ee.textContent = estimate(); ee.classList.remove('flash'); void ee.offsetWidth; ee.classList.add('flash');
+};
+const all = () => { drawSvc(); drawSlots(); drawCal(); summary(); };
+
+$('svc').onclick = e => { const b = e.target.closest('[data-s]'); if (b) { st.svc = b.dataset.s; all(); } };
+$('slots').onclick = e => { const b = e.target.closest('[data-t]'); if (b) { st.slot = b.dataset.t; all(); } };
+$('cal').onclick = e => { const b = e.target.closest('[data-d]'); if (b && !b.disabled) { st.date = new Date(+b.dataset.d); all(); } };
+$('cp').onclick = () => { st.view = new Date(st.view.getFullYear(), st.view.getMonth() - 1, 1); drawCal(); };
+$('cn').onclick = () => { st.view = new Date(st.view.getFullYear(), st.view.getMonth() + 1, 1); drawCal(); };
+document.querySelectorAll('.stepper button').forEach(b => b.onclick = () => { st.ppl = Math.min(60, Math.max(1, st.ppl + +b.dataset.d)); $('ppl').textContent = st.ppl; summary(); });
+$('hands').onchange = e => { st.hands = +e.target.value; summary(); };
+
+$('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const nm = $('nm').value.trim(), ph = $('ph').value.trim();
+  const miss = [];
+  if (!st.date) miss.push('a date'); if (!st.slot) miss.push('a time'); if (!nm) miss.push('your name');
+  if (ph.replace(/\D/g, '').length < 10) miss.push('a valid phone number');
+  if (miss.length) { $('err').textContent = 'Please add ' + miss.join(', ') + '.'; return; }
+  $('err').textContent = '';
+  const s = svc(), ref = 'MN-' + Date.now().toString(36).slice(-5).toUpperCase();
+  const lines = [
+    'Hi Nazwa, I would like to book mehandi.',
+    'Ref: ' + ref,
+    'Occasion: ' + s.name + (s.guests ? ` (${st.ppl} people, ${st.hands === 2 ? 'both hands' : 'one hand'})` : ''),
+    'Date: ' + fmt(st.date) + ', ' + st.slot,
+    'Estimate: ' + estimate(),
+    'Name: ' + nm, 'Phone: ' + ph
+  ];
+  if ($('ar').value.trim()) lines.push('Area: ' + $('ar').value.trim());
+  if ($('ev').value.trim()) lines.push('Event: ' + $('ev').value.trim());
+  if ($('nt').value.trim()) lines.push('Notes: ' + $('nt').value.trim());
+  const text = lines.join('\n');
+  $('ref').textContent = ref; $('msg').textContent = text;
+  if (WA) { const w = $('wa'); w.hidden = false; w.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text); }
+  $('sumBox').hidden = true; $('done').classList.add('on'); $('cpm').textContent = '';
+  $('done').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  try { localStorage.setItem('mn-last', text); } catch (_) {}
+});
+$('cp2').onclick = async () => {
+  try { await navigator.clipboard.writeText($('msg').textContent); $('cpm').textContent = 'Copied. Paste it into your message to Nazwa.'; }
+  catch (_) { $('cpm').textContent = 'Select the text above and copy it.'; }
+};
+$('again').onclick = () => { $('done').classList.remove('on'); $('sumBox').hidden = false; };
+$('yr').textContent = today.getFullYear();
+/* motion */
+const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav = document.querySelector('nav');
+addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 30), { passive: true });
+const vine = '<svg class="vine" viewBox="0 0 1200 70" aria-hidden="true"><path class="l" d="M10 35 C110 5 190 65 300 35 S490 5 600 35 S790 65 900 35 S1090 5 1190 35" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>' +
+  [[150,22,-30],[300,35,0],[450,48,30],[600,35,0],[750,22,-30],[900,35,0],[1050,48,30]].map(([x,y,r],i) => `<g class="lf" style="transition-delay:${0.4 + i * 0.25}s"><path d="M${x} ${y} q12 -18 0 -30 q-12 12 0 30z" fill="currentColor" transform="rotate(${r} ${x} ${y})"/><circle cx="${x}" cy="${y + (i % 2 ? 14 : -14)}" r="3.5" fill="currentColor"/></g>`).join('') + '</svg>';
+['prices', 'insta', 'how'].forEach(id => { const el = $(id); if (el) el.insertAdjacentHTML('afterbegin', '<div style="padding-bottom:clamp(24px,4vw,48px)">' + vine + '</div>'); });
+if (!rm && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  const groups = ['#styles h2', '#styles .lead', '.gal figure', '#prices h2', '#prices .lead', '.pc', '#book h2', '.panel', '.score', '#insta h2', '#insta .lead', '.themes li', '#how h2', '.steps div', 'details', '.foot>*'];
+  groups.forEach(sel => document.querySelectorAll(sel).forEach((el, i) => { el.classList.add('reveal'); el.style.transitionDelay = Math.min(i, 6) * 0.12 + 's'; io.observe(el); el.addEventListener('transitionend', function f(ev) { if (ev.propertyName === 'opacity' && el.classList.contains('on')) { el.classList.remove('reveal', 'on'); el.style.transitionDelay = ''; el.removeEventListener('transitionend', f); } }); }));
+  document.querySelectorAll('.vine').forEach(v => io.observe(v));
+  const hero = document.querySelector('.hero'), lg = document.querySelector('.hero .logo');
+  hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; lg.style.transform = `translate(${x * 18}px, ${y * 18}px) rotate(${x * 3}deg)`; });
+  hero.addEventListener('pointerleave', () => { lg.style.transform = ''; });
+} else document.querySelectorAll('.vine').forEach(v => v.classList.add('on'));
+
+all();
+}
+</script>
+</body>
+</html>
